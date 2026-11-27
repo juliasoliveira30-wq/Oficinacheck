@@ -79,6 +79,6 @@ git init
 git add .
 git commit -m "first commit: projeto base OficinaCheck"
 git branch -M main
-git remote add origin https://github.com/SEU-USUARIO/mvp-aluno18-oficinacheck.git
+git remote add origin https://github.com/juliasoliveira30-wq/Oficinacheck.git
 git push -u origin main
 ```

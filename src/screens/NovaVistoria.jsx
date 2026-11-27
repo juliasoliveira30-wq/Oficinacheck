@@ -53,11 +53,13 @@ export default function NovaVistoria({ voltar, salvou }) {
           {foto ? (
             <img src={`data:image/jpeg;base64,${foto}`} alt="Foto do veículo" className="w-full" />
           ) : (
-            <div className="grid h-56 place-items-center bg-gradient-to-br from-white to-orange-50 text-slate-500">
-              <div className="text-center">
-                <div className="text-4xl">📷</div>
-                <p className="mt-2 font-semibold">Fotografar o veículo</p>
-                <p className="text-sm">Registre arranhões e amassados antes de começar</p>
+            <div className="relative grid h-56 place-items-center overflow-hidden text-white">
+              <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1000&q=85" alt="Carro pronto para vistoria" className="absolute inset-0 h-full w-full object-cover" />
+              <div className="absolute inset-0 bg-gradient-to-t from-graxa/90 via-graxa/35 to-graxa/10" />
+              <div className="relative rounded-2xl px-5 text-center">
+                <div className="mx-auto grid h-14 w-14 place-items-center rounded-2xl bg-sinal text-2xl shadow-lg">📷</div>
+                <p className="mt-3 font-extrabold">Fotografar o veículo</p>
+                <p className="mt-1 text-xs text-white/75">Registre arranhões e amassados antes de começar</p>
               </div>
             </div>
           )}

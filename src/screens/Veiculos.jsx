@@ -36,10 +36,14 @@ export default function Veiculos({ user, nova }) {
       />
 
       <main className="mx-auto max-w-lg space-y-5 px-4 pb-28 pt-6">
-        <section className="rounded-3xl bg-asfalto p-5 text-white shadow-xl shadow-asfalto/10">
-          <p className="text-xs font-bold uppercase tracking-[.18em] text-orange-300">Painel do técnico</p>
-          <p className="mt-2 truncate text-sm text-white/70">{user.email}</p>
-          <p className="mt-4 text-3xl font-extrabold">{lista.length}<span className="ml-2 text-sm font-medium text-white/60">vistorias registradas</span></p>
+        <section className="relative min-h-44 overflow-hidden rounded-3xl bg-asfalto p-5 text-white shadow-xl shadow-asfalto/10">
+          <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1000&q=85" alt="Carro dentro de uma oficina" className="absolute inset-0 h-full w-full object-cover" />
+          <div className="absolute inset-0 bg-gradient-to-r from-asfalto via-asfalto/80 to-asfalto/20" />
+          <div className="relative">
+            <p className="text-xs font-bold uppercase tracking-[.18em] text-orange-300">Painel do técnico</p>
+            <p className="mt-2 truncate text-sm text-white/70">{user.email}</p>
+            <p className="mt-8 text-3xl font-extrabold">{lista.length}<span className="ml-2 text-sm font-medium text-white/60">vistorias registradas</span></p>
+          </div>
         </section>
         <input className="campo" placeholder="Buscar por placa" value={busca} onChange={(e) => setBusca(e.target.value)} />
 
