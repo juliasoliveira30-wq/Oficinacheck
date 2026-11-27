@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+body {
+  @apply bg-papel text-asfalto font-sans antialiased;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+* { -webkit-tap-highlight-color: transparent; }
+::selection { @apply bg-sinal text-white; }
+.campo {
+  @apply w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-base outline-none transition placeholder:text-slate-400 focus:border-sinal focus:ring-4 focus:ring-sinal/10;
+}
+.btn-sinal {
+  @apply w-full rounded-xl bg-sinal px-4 py-3.5 font-bold text-white shadow-sm transition active:scale-[.98] disabled:cursor-not-allowed disabled:opacity-50;
+}
+.btn-neutro {
+  @apply rounded-xl border border-slate-200 bg-slate-100 px-4 py-3 font-bold text-asfalto transition active:scale-[.98] disabled:opacity-50;
+}
